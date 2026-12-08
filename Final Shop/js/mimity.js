@@ -23,7 +23,7 @@ $(function(){
 		var thumb = $(this).attr('href');
 		$('.product-loader').show();
 		$('.product-main-image img').attr('src',thumb);
-		$('.product-main-image img').load(function(){
+		$('.product-main-image img').one('load', function(){
 			$('.product-loader').hide();
 		})
 		return false
